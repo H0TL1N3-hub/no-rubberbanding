@@ -4,7 +4,7 @@
 
 When you lead, the game gives the cars behind you extra engine power and grip until they catch up. When you fall behind, the leaders slow down and wait. NO RUBBERBANDING turns that off, or down to the level you like, from its own page in the pause menu.
 
-**[Download the latest release](https://github.com/H0TL1N3-hub/no-rubberbanding/releases)** · [Leia em português](README.pt-BR.md) · [Changelog](CHANGELOG.md)
+**[Download the latest release](https://github.com/H0TL1N3-hub/no-rubberbanding/releases)** · [Watch the video](https://www.youtube.com/watch?v=2G0L637q3Aw) · [Page on gta6-mods.fr](https://gta6-mods.fr/pt/no-rubberbanding/) · [Leia em português](README.pt-BR.md) · [Changelog](CHANGELOG.md)
 
 By **Hotline**. A plugin for [VISE](https://github.com/letilav0/VISE). Open source, MIT licence.
 
@@ -65,7 +65,7 @@ Everything you need is in **Start > MODS**. Changes are saved at once and count 
 
 ## Known limits
 
-- **One rival can still run away.** The mod works normally in most races. In roughly 1 out of 5, though, one rival can still pull far ahead: it is much faster through the corners, with no rubberbanding boost, and I don't know why yet. The example video on the mod page captured one of these races, so you can see exactly what it looks like. If it happens to you, my official advice is to shove him off the track early, hahaha.
+- **One rival can still run away.** The mod works normally in most races. In roughly 1 out of 5, though, one rival can still pull far ahead: it is much faster through the corners, with no rubberbanding boost, and I don't know why yet. The [example video](https://www.youtube.com/watch?v=2G0L637q3Aw) captured one of these races, so you can see exactly what it looks like. If it happens to you, my official advice is to shove him off the track early, hahaha.
 - **Fast cars may show no difference in the speed limit.** They rarely reach their estimated top speed. The limit matters most in races with slower cars.
 - **A leader you cannot catch will not wait for you.** If that is too hard, raise *Wait for you*.
 

@@ -4,7 +4,7 @@
 
 Quando você lidera, o jogo dá motor e aderência a mais para quem está atrás, até te alcançarem. Quando você fica para trás, os líderes freiam e esperam. O NO RUBBERBANDING desliga isso, ou reduz até o ponto que você quiser, em uma página própria no menu de pausa.
 
-**[Baixar a versão mais recente](https://github.com/H0TL1N3-hub/no-rubberbanding/releases)** · [Read it in English](README.md) · [Histórico de versões (em inglês)](CHANGELOG.md)
+**[Baixar a versão mais recente](https://github.com/H0TL1N3-hub/no-rubberbanding/releases)** · [Ver o vídeo](https://www.youtube.com/watch?v=2G0L637q3Aw) · [Página no gta6-mods.fr](https://gta6-mods.fr/pt/no-rubberbanding/) · [Read it in English](README.md) · [Histórico de versões (em inglês)](CHANGELOG.md)
 
 Por **Hotline**. Um plugin do [VISE](https://github.com/letilav0/VISE). Código aberto, licença MIT.
 
@@ -65,7 +65,7 @@ O `NoRubberbanding.ini` guarda os mesmos ajustes e mais alguns. Ele é lido quan
 
 ## Limitações conhecidas
 
-- **Um rival ainda pode disparar.** Na maioria das corridas o mod funciona normalmente. Mas em cerca de 1 a cada 5 um rival ainda pode disparar na frente: ele é muito mais rápido nas curvas, sem força extra do elástico, e ainda não sei o motivo. O vídeo de exemplo da página do mod capturou uma dessas corridas, então dá para ver exatamente como é. Se acontecer com você, minha sugestão oficial é jogar ele pra fora da pista logo no começo, hahaha.
+- **Um rival ainda pode disparar.** Na maioria das corridas o mod funciona normalmente. Mas em cerca de 1 a cada 5 um rival ainda pode disparar na frente: ele é muito mais rápido nas curvas, sem força extra do elástico, e ainda não sei o motivo. O [vídeo de exemplo](https://www.youtube.com/watch?v=2G0L637q3Aw) capturou uma dessas corridas, então dá para ver exatamente como é. Se acontecer com você, minha sugestão oficial é jogar ele pra fora da pista logo no começo, hahaha.
 - **Com carros rápidos, o limite de velocidade pode não fazer diferença.** Eles raramente chegam à velocidade máxima estimada. O limite pesa mais em corridas com carros mais lentos.
 - **Um líder que você não consegue alcançar não vai te esperar.** Se ficar difícil demais, aumente *Esperar por você*.
 
