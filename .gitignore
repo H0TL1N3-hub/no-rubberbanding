@@ -1,0 +1,15 @@
+# Build output
+obj/
+*.asi
+
+# Written by the plugin
+*.log
+*.csv
+
+# Release packages and notes: they go to the Releases page
+release/
+*.zip
+
+# Editors
+.vs/
+.vscode/

@@ -1,0 +1,56 @@
+name: Bug report
+description: Something does not work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report! You can write in English or Portuguese.
+        Before you start, please read the [known limits](https://github.com/H0TL1N3-hub/no-rubberbanding#known-limits).
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen
+      description: Which race, which car, how many rivals, and whether it happens every time.
+    validations:
+      required: true
+  - type: input
+    id: mod
+    attributes:
+      label: Mod version
+      placeholder: 1.0.2
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Game build
+      placeholder: 1.0.2.1
+    validations:
+      required: true
+  - type: input
+    id: vise
+    attributes:
+      label: VISE version
+      placeholder: 0.9.8
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods installed
+      description: Above all, any other mod that changes races.
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: |
+        Attach `plugins\NoRubberbanding.log`, or paste it here. It is written again every time the game starts, so copy it before you play again.
+        For a problem in a race, `NoRubberbanding-races.csv` helps too (set `race_log=1` in `NoRubberbanding.ini` and repeat the race).
