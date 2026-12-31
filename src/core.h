@@ -15,7 +15,7 @@
 #include "game_addresses.h"
 #include "vise.h"
 
-#define NRB_VERSION "1.0.2"
+#define NRB_VERSION "1.0.3"
 #define NRB_AUTHOR "Hotline"
 
 namespace core {
@@ -74,10 +74,15 @@ void log(const char* fmt, ...) {
 int readInt(const wchar_t* section, const wchar_t* key, int def, int lo, int hi) {
     return std::clamp(int(GetPrivateProfileIntW(section, key, def, g_ini.c_str())), lo, hi);
 }
+std::wstring withoutNote(std::wstring v) { v.erase(std::min(v.find(L';'), v.size())); v.erase(v.find_last_not_of(L' ') + 1); return v; }
 std::wstring readText(const wchar_t* section, const wchar_t* key, const wchar_t* def) {
-    wchar_t b[128]; GetPrivateProfileStringW(section, key, def, b, 128, g_ini.c_str()); return b;
+    wchar_t b[128]; GetPrivateProfileStringW(section, key, def, b, 128, g_ini.c_str()); return withoutNote(b);
 }
-void writeText(const wchar_t* section, const wchar_t* key, const std::wstring& v) { WritePrivateProfileStringW(section, key, v.c_str(), g_ini.c_str()); }
+void writeText(const wchar_t* section, const wchar_t* key, std::wstring v) {  // changes the value and keeps the explanation at the end of the line
+    wchar_t old[512]; GetPrivateProfileStringW(section, key, L"", old, 512, g_ini.c_str());
+    if (const wchar_t* note = wcschr(old, L';')) { const size_t at = note - old; v.append(at > v.size() ? at - v.size() : 1, L' '); v += note; }
+    WritePrivateProfileStringW(section, key, v.c_str(), g_ini.c_str());
+}
 void writeInt(const wchar_t* section, const wchar_t* key, int v) { writeText(section, key, std::to_wstring(v)); }
 
 struct Entity {  // a game handle: two script cells

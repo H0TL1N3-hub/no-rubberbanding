@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.0.3 (2026-12-31)
+
+- If one rival runs far away from the other rivals (more than 150 m for 10 seconds), it is slowed down until the end of the race. The farther ahead it is, the more it slows, and gently, so it stays a leader you can catch. It is compared only with the other rivals: where you are makes no difference. At most one car per race, never yours. `[race] lone_leader=0` turns it off. The race log has four new columns.
+- Settings file rewritten: one option per line, with its explanation next to it.
+- One MODS entry for several mods: other mods that use the same page (`src/shared_menu.h`) share it with this one, with a tab for each. See [docs/shared-menu.md](docs/shared-menu.md).
+- The page always uses the language of the game, and English for one it does not have. The Language setting is gone, and `[page] language` in an old settings file is ignored.
+- New look for the page, close to the menus of the game: its own fonts (Barlow Condensed and Figtree), smaller tabs, headings, a counter and an original background with a dusk sky and palm trees, drawn by the mod.
+- Page Down opens and closes the page, in the pause menu or while playing, even when VISE has no room for the entry. `[page] open_key` changes the key or turns it off.
+- The page shows the keys of the keyboard (Esc, X, Q, E) when you use the keyboard.
+- `[page] start_row=0` in the settings file: no entry of its own in the Start menu.
+- Other plugins can read and change the settings: `NoRubberbanding_Get` and `NoRubberbanding_Set`.
+
 ## 1.0.2
 
 First public release.

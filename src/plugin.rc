@@ -1,7 +1,8 @@
 #include <winver.h>
+#include "shared_menu.rc"
 VS_VERSION_INFO VERSIONINFO
-FILEVERSION 1,0,2,0
-PRODUCTVERSION 1,0,2,0
+FILEVERSION 1,0,3,0
+PRODUCTVERSION 1,0,3,0
 FILETYPE VFT_DLL
 BEGIN
   BLOCK "StringFileInfo"
@@ -13,8 +14,8 @@ BEGIN
       VALUE "CompanyName", "Hotline"
       VALUE "LegalCopyright", "Copyright (c) 2026 Hotline. MIT License."
       VALUE "OriginalFilename", "NoRubberbanding.asi"
-      VALUE "FileVersion", "1.0.2"
-      VALUE "ProductVersion", "1.0.2"
+      VALUE "FileVersion", "1.0.3"
+      VALUE "ProductVersion", "1.0.3"
     END
   END
   BLOCK "VarFileInfo"

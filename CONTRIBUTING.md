@@ -10,7 +10,7 @@ If the problem is in a race, such as a rival that runs away, a race log helps a 
 
 ## Fix a translation
 
-Every text is in `src/languages.h`, one block per language. Keep the order of the texts, save the file as UTF-8 and keep them short: they have to fit on the page.
+The texts of the settings are in `src/languages.h` and the ones of the page (Yes, No, Back...) in `src/shared_menu.h`, one block per language. Keep the order of the texts, save the file as UTF-8 and keep them short: they have to fit on the page.
 
 ## Change the code
 
