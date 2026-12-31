@@ -13,7 +13,7 @@ By **Hotline**. A plugin for [VISE](https://github.com/letilav0/VISE). Open sour
 - **No extra power for rivals.** No more cars gaining speed from nowhere.
 - **The leaders really race.** They barely slow down to wait for you.
 - **A speed limit for each rival,** at the top speed of its own car.
-- **No runaway rival.** One that gets more than 150 m ahead of the other rivals is held back, so you can catch it.
+- **No runaway leader.** If one rival shoots off and opens a huge gap, the mod holds it back so you can catch it.
 
 Your car is never changed, nothing happens outside races, and no game file is touched.
 
@@ -71,7 +71,7 @@ With more than one mod on the page, LB / RB or Q / E change the tab.
 
 ## Known limits
 
-- **One rival can still pull ahead for a while.** In some races one rival is much faster through the corners, with no rubberbanding boost, and I don't know why yet. The [example video](https://www.youtube.com/watch?v=2G0L637q3Aw), recorded before version 1.0.3, shows one of these races. Now, when a rival gets more than 150 m ahead of the other rivals for 10 seconds, the mod slows it down until the end of the race, so you can catch it. Two rivals that run away together are not slowed down. For those, my official advice is still to shove them off the track early, hahaha.
+- **Two rivals can still run away together sometimes.** My official advice: shove them off the track early, hahaha.
 - **Fast cars may show no difference in the speed limit.** They rarely reach their estimated top speed. The limit matters most in races with slower cars.
 - **A leader you cannot catch will not wait for you.** If that is too hard, raise *Wait for you*.
 

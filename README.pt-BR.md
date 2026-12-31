@@ -13,7 +13,7 @@ Por **Hotline**. Um plugin do [VISE](https://github.com/letilav0/VISE). Código 
 - **Rivais sem força extra.** Ninguém mais ganha velocidade do nada.
 - **Os líderes correm de verdade.** Eles quase não freiam para te esperar.
 - **Um limite de velocidade para cada rival,** na velocidade máxima do próprio carro.
-- **Sem rival disparado.** Quem abre mais de 150 m dos outros rivais é segurado, para dar para alcançar.
+- **Sem líder disparado.** Se um rival abre muita vantagem, o mod segura ele para você alcançar.
 
 O seu carro nunca é alterado, nada acontece fora das corridas e nenhum arquivo do jogo é tocado.
 
@@ -71,7 +71,7 @@ O `NoRubberbanding.ini` guarda os mesmos ajustes e mais alguns. Ele é lido quan
 
 ## Limitações conhecidas
 
-- **Um rival ainda pode abrir vantagem por um tempo.** Em algumas corridas um rival é muito mais rápido nas curvas, sem força extra do elástico, e ainda não sei o motivo. O [vídeo de exemplo](https://www.youtube.com/watch?v=2G0L637q3Aw), gravado antes da versão 1.0.3, mostra uma dessas corridas. Agora, quando um rival fica mais de 150 m à frente dos outros rivais por 10 segundos, o mod o segura até o fim da corrida, para dar para alcançar. Dois rivais que disparam juntos não são segurados. Para esses, minha sugestão oficial continua sendo jogar pra fora da pista logo no começo, hahaha.
+- **Às vezes dois rivais ainda disparam juntos.** Minha sugestão oficial: jogue eles pra fora da pista logo no começo, hahaha.
 - **Com carros rápidos, o limite de velocidade pode não fazer diferença.** Eles raramente chegam à velocidade máxima estimada. O limite pesa mais em corridas com carros mais lentos.
 - **Um líder que você não consegue alcançar não vai te esperar.** Se ficar difícil demais, aumente *Esperar por você*.
 
